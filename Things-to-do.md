@@ -16,4 +16,8 @@ Do we want to rent a small server to run stuff (e.g., the telegram bot)?
 
 ### DB
 
-We could use something like [airtable](https://www.airtable.com/) for inserting and reading both info related to job board and to salary stuff. 
+We could use something like [airtable](https://www.airtable.com/) for inserting and reading both info related to job board and to salary stuff.
+
+### Website
+
+I [Angelo] like the mkdocs solution for creating the website. Do we want to have some GitHub pipeline for automatically building the site? We could than do things like, at every hour read from the db, collect the job info, create a static page and serve it via GitHub.

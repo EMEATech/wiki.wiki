@@ -4,5 +4,7 @@
 
 - More information on visas, travel, etc. There are often things that people know about travelling to specific places (e.g. getting super saver tickets to Switzerland, specific night trains that aren't available online, or are hard to find, but are useful to know about, the Dutch startup visa, etc etc). We should add more information we know and encourage anyone with relevant personal experiences to contribute too -- and adding links to existing blogs etc that are high quality. This stuff is generally hard to find on Google as there is so much content marketing in the same space.
 
+- More information on things like salary negotiation, avg. salary for job type, etc. It would be nice to have some way for anonymously sourcing the data.
+
 - Probably lots more.
 

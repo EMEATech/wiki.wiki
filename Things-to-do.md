@@ -16,7 +16,7 @@ Do we want to rent a small server to run stuff (e.g., the telegram bot)?
 
 ### DB
 
-We could use something like [airtable](https://www.airtable.com/) for inserting and reading both info related to job board and to salary stuff.
+As a DB for the jobs, we are currently using [airtable](https://www.airtable.com/).
 
 ### Website
 

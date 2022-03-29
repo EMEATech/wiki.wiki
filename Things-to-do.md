@@ -8,16 +8,16 @@
 
 - Probably lots more.
 
-## Implementation options
+## DevOps
+- As a DB for the jobs, we are currently using [airtable](https://www.airtable.com/).
 
-### DevOps
+## Things to discuss
 
-Do we want to rent a small server to run stuff (e.g., the telegram bot)?
+### A server?
 
-### DB
+Do we want to rent a small server to run stuff (e.g., the telegram bot)? 
 
-As a DB for the jobs, we are currently using [airtable](https://www.airtable.com/).
 
-### Website
+### Website building
 
 I [Angelo] like the mkdocs solution for creating the website. Do we want to have some GitHub pipeline for automatically building the site? We could than do things like, at every hour read from the db, collect the job info, create a static page and serve it via GitHub.
